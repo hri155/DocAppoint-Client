@@ -19,8 +19,8 @@ Doctor Appointment Booking System — Category A9 (CAT_08)
 
 ## Demo Account
 
-- **Email:** test+1234@gmail.com
-- **Password:** Test@1234
+- **Email:** test+123467@gmail.com
+- **Password:** 12345678Aa@
 
 ## Tech Stack
 
