@@ -4,7 +4,8 @@ Doctor Appointment Booking System — Category A9 (CAT_08)
 
 **Author:** Hridi (hridibaishya@gmail.com)
 
-- **Live URL:** https://YOUR-CLIENT-URL.vercel.app
+- **Live URL:** https://docappoint-client-dusky.vercel.app
+- **API URL:** https://docappoint-server-flax.vercel.app
 - **Client GitHub:** https://github.com/hri155/DocAppoint-Client
 - **Server GitHub:** https://github.com/hri155/DocAppoint-Server
 
